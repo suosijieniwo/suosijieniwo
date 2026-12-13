@@ -15,9 +15,7 @@
   </picture>
 </a>
 
-做客服质检时，我想把抽到的会话放在一起看，省得在后台一条条点开。于是写了这个 Windows 小工具。把一列会话 ID 粘进去，就能导出一份 Excel，一张表看汇总，另一张看聊天原文。
 
-我最在意的是别漏消息。工具会把无法确认记录是否完整的会话标成「部分成功」，方便我回头核对。中途停了也能接着跑。
 
 [下载 Windows 版](https://github.com/suosijieniwo/holly-crm-chat-detail-crawler/releases/latest)　·　[使用说明](https://github.com/suosijieniwo/holly-crm-chat-detail-crawler/blob/main/docs/user-guide-zh-CN.md)　·　[源码](https://github.com/suosijieniwo/holly-crm-chat-detail-crawler/tree/main/src)
 
