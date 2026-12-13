@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" font-family="Arial,Helvetica,sans-serif">
+<style>
+@media(prefers-reduced-motion:no-preference){
+.sheet{animation:lift 5s ease-in-out infinite}
+.filter{animation:lift 5s ease-in-out .45s infinite}
+.row{animation:fill 5s ease-in-out 1s infinite;transform-origin:0 0}
+.tag{animation:enter 1s ease-out}
+@keyframes lift{50%{transform:translateY(-18px)}}
+@keyframes fill{0%,100%{transform:scaleX(.35)}45%,70%{transform:scaleX(1)}}
+@keyframes enter{from{opacity:0;transform:translateY(10px)}}
+}
+</style>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#142cc5"/><stop offset="1" stop-color="#4263ff"/></linearGradient>
+<pattern id="grid" width="88" height="44" patternUnits="userSpaceOnUse"><path d="M0 22L44 0 88 22 44 44Z" stroke="#fff" fill="none" opacity=".18"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".65" stop-color="white"/></linearGradient>
+<mask id="mask"><rect x="550" width="650" height="390" fill="url(#fade)"/></mask>
+<path id="tile" d="M-173 -8L-15 -87Q0 -95 15 -87L173 -8Q189 0 173 8L15 87Q0 95 -15 87L-173 8Q-189 0 -173 -8Z"/>
+</defs>
+<rect width="1200" height="390" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="390" rx="24" fill="url(#grid)" mask="url(#mask)"/>
+<g transform="translate(55 76)" fill="#d5ff62"><path d="M0 -15h9V9H0zM15 -15h9V9h-9zM30 -15h9V9h-9z" transform="skewX(-25)"/><text x="63" y="6" font-size="22" font-weight="bold" letter-spacing="3">TOOLMAKER</text></g>
+<text x="49" y="218" font-size="96" font-weight="700" letter-spacing="-5" fill="white">suosijieniwo</text>
+<g class="tag"><text x="56" y="314" font-size="29" fill="#e7eeff">Desktop tools</text><path d="M258 303H314m-12 -11 12 11 -12 11" fill="none" stroke="#d5ff62" stroke-width="3"/><text x="340" y="314" font-size="29" fill="#e7eeff">Workflow automation</text></g>
+<g transform="translate(926 0)">
+<g transform="translate(0 273)">
+<use href="#tile" y="10" fill="#102596"/><use href="#tile" fill="#d1ff58"/>
+<g transform="matrix(1 .5 -1 .5 0 -73)" fill="none" stroke="#244083" stroke-width="3">
+<rect width="146" height="146" rx="5"/><path d="M0 34H146M0 71H146M0 108H146M44 0V146"/>
+<g transform="translate(56 54)" stroke-width="10"><path class="row" d="M0 0H74M0 36H47M0 72H61"/></g></g></g>
+<g transform="translate(0 200)"><g class="filter"><use href="#tile" y="8" fill="#182cbc"/><use href="#tile" fill="#7797ff" fill-opacity=".93" stroke="#c1d5ff" stroke-width="2"/>
+<g transform="matrix(1 .5 -1 .5 0 0)" stroke="#172eaa" stroke-width="10" fill="none"><path d="M-67 25V67H67V25M0 -65V32M-31 0L0 32 31 0"/></g></g></g>
+<g transform="translate(0 123)"><g class="sheet"><use href="#tile" y="9" fill="#a0b6fe"/><use href="#tile" fill="#f4f7ff"/>
+<g transform="matrix(1 .5 -1 .5 0 0)"><path d="M-58 -56H58Q73 -56 73 -41V33Q73 48 58 48H-22L-54 73V48H-58Q-73 48 -73 33V-41Q-73 -56 -58 -56" fill="#2947e9"/><g fill="#fff"><circle cx="-34" r="9"/><circle r="9"/><circle cx="34" r="9"/></g></g></g></g></g>
+</svg>
