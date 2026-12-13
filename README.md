@@ -5,7 +5,6 @@
   <img width="100%" src="./assets/hero-light.svg" alt="suosijieniwo · 桌面工具与流程自动化">
 </picture>
 
-嗨，我是 suosijieniwo。平时写点小工具，能少复制粘贴几次就挺好。
 
 ## [合力 CRM 会话导出工具](https://github.com/suosijieniwo/holly-crm-chat-detail-crawler)
 
